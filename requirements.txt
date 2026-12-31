@@ -1,0 +1,12 @@
+requests
+beautifulsoup4
+pandas
+numpy
+scikit-learn
+catboost
+optuna
+shap
+matplotlib
+plotly
+streamlit
+joblib
